@@ -40,6 +40,11 @@
       },
       {
         "type": "mpn",
+        "value": "9905702-136.A00G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
         "value": "KVR26N19S8",
         "region": "all"
       },
